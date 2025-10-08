@@ -1,0 +1,13 @@
+build/
+*.vcxproj
+*.ncb
+*.sln
+*.user
+*.obj
+*.pdb
+*.ipch
+*.log
+*.exe
+*.dll
+*.out
+*.DS_Store 

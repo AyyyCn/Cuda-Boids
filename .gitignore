@@ -1,0 +1,78 @@
+# General
+.DS_Store
+Thumbs.db
+*.log
+
+# Visual Studio
+.vs/
+*.VC.db
+*.VC.opendb
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.vcxproj.user
+
+# Build directories (CMake/VS)
+build/
+**/build/
+**/CMakeFiles/
+**/CMakeCache.txt
+**/cmake_install.cmake
+**/cmake_uninstall.cmake
+**/Makefile
+**/install_manifest.txt
+**/Testing/
+
+# Configuration and cache
+CMakeUserPresets.json
+CMakeUserPresets.json.user
+
+# Compiled binaries/intermediates
+**/Debug/
+**/Release/
+**/RelWithDebInfo/
+**/MinSizeRel/
+**/x64/
+**/Win32/
+**/*.tlog
+**/*.obj
+**/*.o
+**/*.pdb
+**/*.idb
+**/*.ilk
+**/*.exp
+**/*.lib
+**/*.dll
+**/*.exe
+**/*.manifest
+**/*.pch
+**/*.ipch
+**/*.rsp
+**/*.cache
+
+# CUDA/NVCC intermediates
+**/*.cubin
+**/*.fatbin
+**/*.ptx
+**/*.cu.cpp
+**/*.cudafe*
+**/*.module_id
+**/*.linkinfo
+
+# Generated project files inside build trees
+**/build/**/*.sln
+**/build/**/*.vcxproj
+**/build/**/*.vcxproj.filters
+**/build/**/*.vcxproj.user
+
+# GLFW (ignore entire vendor directory)
+glfw-3.4/
+
+# Package managers / archives
+**/*.zip
+**/*.7z
+**/*.tar
+**/*.tar.gz
+
+
